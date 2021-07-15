@@ -11,4 +11,4 @@ Examples:
 * Winter will be hard.
 * Give me 10 gold or I will attack you.
 * If you will create me a sword - I will give you 10 gold.
-* Allow me to swim on your ship - and I will help to protect it.
+* Allow me to enter your ship - and I will help to protect it.
