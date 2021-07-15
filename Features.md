@@ -6,4 +6,6 @@
 
 [Civilization](Civilization)
 
+[Enemy](Enemy)
+
 [AI](AI)
