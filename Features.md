@@ -10,4 +10,6 @@
 
 [AI](AI)
 
+[Communication](Communication)
+
 [Time](Time)
