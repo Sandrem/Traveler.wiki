@@ -1,4 +1,4 @@
-Welcome to the Traveller wiki!
+Welcome to the Traveler wiki!
 
 [Concept](Concept)
 [Features](Features)
